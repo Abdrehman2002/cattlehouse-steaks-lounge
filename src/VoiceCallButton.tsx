@@ -1,5 +1,5 @@
 import { useState } from "react";
-import { Phone, PhoneOff, Loader2, Sparkles } from "lucide-react";
+import { Phone, PhoneOff, Loader2 } from "lucide-react";
 import { RetellWebClient } from "retell-client-js-sdk";
 import { createWebCall } from "./retell";
 
