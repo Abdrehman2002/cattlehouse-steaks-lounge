@@ -28,8 +28,17 @@ function App() {
 
         {/* CTA Section */}
         <section className="cta-section">
-          <VoiceCallButton agentId="agent_327ca58b4854808b77e7fc1351" />
-          <p className="cta-note">Experience our 24/7 AI Concierge • Instant reservations & menu guidance</p>
+          <div className="button-group">
+            <div className="button-container">
+              <VoiceCallButton agentId="agent_327ca58b4854808b77e7fc1351" label="CALL CONCIERGE (ENGLISH)" />
+              <p className="button-subtitle">English support • Reservations & menu guidance</p>
+            </div>
+            <div className="button-container">
+              <VoiceCallButton agentId="agent_22c9ddc0fce0a453fab8242c52" label="ПОЗВОНИТЬ КОНСЬЕРЖУ" />
+              <p className="button-subtitle">Поддержка на русском языке • Бронирование и меню</p>
+            </div>
+          </div>
+          <p className="cta-note">Experience our 24/7 AI Concierge in your preferred language</p>
         </section>
 
         <footer className="footer">

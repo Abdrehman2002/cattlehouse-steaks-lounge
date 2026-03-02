@@ -5,9 +5,10 @@ import { createWebCall } from "./retell";
 
 interface Props {
   agentId: string;
+  label?: string;
 }
 
-export default function VoiceCallButton({ agentId }: Props) {
+export default function VoiceCallButton({ agentId, label = "CALL CONCIERGE" }: Props) {
   const [status, setStatus] = useState<"idle" | "calling" | "connected">("idle");
   const [client, setClient] = useState<RetellWebClient | null>(null);
 
@@ -58,7 +59,7 @@ export default function VoiceCallButton({ agentId }: Props) {
         <div style={iconWrapper}>
           <Phone size={22} strokeWidth={2.5} />
         </div>
-        <span style={buttonText}>CALL CONCIERGE</span>
+        <span style={buttonText}>{label}</span>
       </button>
     );
   }
