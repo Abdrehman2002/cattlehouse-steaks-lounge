@@ -38,7 +38,7 @@ function App() {
               <p className="button-subtitle">Поддержка на русском языке • Бронирование и меню</p>
             </div>
             <div className="button-container">
-              <VoiceCallButton agentId="agent_d757df12b05ea8531725293a31" label="کانسیرج کو کال کریں" />
+              <VoiceCallButton agentId="agent_c6e6edc643deb0aea7fd380a05" label="کانسیرج کو کال کریں" />
               <p className="button-subtitle">اردو میں مدد • ریزرویشن اور مینو</p>
             </div>
           </div>
