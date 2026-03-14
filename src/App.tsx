@@ -37,6 +37,10 @@ function App() {
               <VoiceCallButton agentId="agent_22c9ddc0fce0a453fab8242c52" label="ПОЗВОНИТЬ КОНСЬЕРЖУ" />
               <p className="button-subtitle">Поддержка на русском языке • Бронирование и меню</p>
             </div>
+            <div className="button-container">
+              <VoiceCallButton agentId="agent_d757df12b05ea8531725293a31" label="کانسیرج کو کال کریں" />
+              <p className="button-subtitle">اردو میں مدد • ریزرویشن اور مینو</p>
+            </div>
           </div>
           <p className="cta-note">Experience our 24/7 AI Concierge in your preferred language</p>
         </section>

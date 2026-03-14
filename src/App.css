@@ -181,30 +181,32 @@
 
 .button-group {
   display: flex;
-  gap: 2vw;
+  gap: 1.5vw;
   justify-content: center;
   align-items: flex-start;
   margin-bottom: 2vh;
+  flex-wrap: wrap;
 }
 
 .button-container {
   flex: 1;
-  max-width: 400px;
+  min-width: 280px;
+  max-width: 350px;
 }
 
 .call-button {
   margin: 0 auto 1vh;
-  transform: scale(1.1);
+  transform: scale(1);
   width: 100%;
 }
 
 .call-button:hover {
-  transform: scale(1.15) translateY(-3px);
+  transform: scale(1.05) translateY(-3px);
   box-shadow: 0 16px 48px rgba(201, 169, 98, 0.5);
 }
 
 .call-button:active {
-  transform: scale(1.1) translateY(0);
+  transform: scale(1) translateY(0);
 }
 
 .button-subtitle {
@@ -275,6 +277,14 @@
   }
 }
 
+/* Tablet and smaller laptops */
+@media (max-width: 1024px) {
+  .button-container {
+    min-width: 240px;
+    max-width: 300px;
+  }
+}
+
 /* Mobile Optimization */
 @media (max-width: 768px) {
   .content {
@@ -293,41 +303,13 @@
 
   .button-group {
     flex-direction: column;
-    gap: 2vh;
+    gap: 1.5vh;
     align-items: stretch;
   }
 
   .button-container {
     max-width: 100%;
-  }
-
-  .call-button {
-    transform: scale(1);
-  }
-
-  .call-button:hover {
-    transform: scale(1.02) translateY(-2px);
-  }
-
-  .call-button:active {
-    transform: scale(1) translateY(0);
-  }
-}
-
-/* Extra small devices */
-@media (max-width: 480px) {
-  .content {
-    padding: 2vh 12px 1.5vh;
-  }
-
-  .brand-logo {
-    width: 45px;
-    height: 45px;
-    margin-bottom: 8px;
-  }
-
-  .button-group {
-    gap: 1.5vh;
+    min-width: auto;
   }
 
   .call-button {
@@ -343,33 +325,92 @@
   }
 }
 
-/* Landscape mobile */
-@media (max-height: 600px) {
+/* Extra small devices */
+@media (max-width: 480px) {
   .content {
-    padding: 1.5vh 16px 1vh;
+    padding: 1.5vh 12px 1vh;
   }
 
   .brand-logo {
-    width: 40px;
-    height: 40px;
-    margin-bottom: 6px;
+    width: 45px;
+    height: 45px;
+    margin-bottom: 8px;
+  }
+
+  .button-group {
+    gap: 1.2vh;
+  }
+
+  .call-button {
+    transform: scale(0.9);
+  }
+
+  .call-button:hover {
+    transform: scale(0.92) translateY(-2px);
+  }
+
+  .call-button:active {
+    transform: scale(0.9) translateY(0);
+  }
+
+  .button-subtitle {
+    font-size: 0.7rem;
+  }
+}
+
+/* Landscape mobile */
+@media (max-height: 600px) {
+  .content {
+    padding: 1vh 16px 0.5vh;
+  }
+
+  .brand-logo {
+    width: 35px;
+    height: 35px;
+    margin-bottom: 4px;
   }
 
   .message-section {
-    padding: 1vh 0;
+    padding: 0.5vh 0;
+  }
+
+  .headline {
+    margin-bottom: 1vh;
+  }
+
+  .problem {
+    margin-bottom: 1.5vh;
   }
 
   .button-group {
     flex-direction: row;
-    gap: 2vw;
+    gap: 1vw;
+    margin-bottom: 1vh;
+  }
+
+  .button-container {
+    min-width: 200px;
+    max-width: 250px;
   }
 
   .call-button {
-    transform: scale(0.85);
+    transform: scale(0.75);
     margin-bottom: 0.5vh;
   }
 
+  .button-subtitle {
+    font-size: 0.65rem;
+  }
+
+  .cta-note {
+    font-size: 0.75rem;
+  }
+
   .footer {
-    padding-top: 1vh;
+    padding-top: 0.5vh;
+  }
+
+  .footer p {
+    font-size: 0.65rem;
   }
 }
